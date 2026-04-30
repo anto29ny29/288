@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+<textarea id="note"></textarea>
+<button onclick="save()">Save</button>
+
+<script>
+note.value=localStorage.note||"";
+function save(){
+  localStorage.note=note.value;
+}
+</script>
+</body>
+</html>
